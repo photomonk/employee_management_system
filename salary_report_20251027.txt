@@ -1,0 +1,11 @@
+SALARY REPORT
+Generated on: 2025-10-27 00:25:26
+==========================================
+
+ID: 23456 | Name: shlok mahajan | Type: Full-time | Net Salary: $55800.00 | Tax: $7500.00
+ID: 24567 | Name: Tarang yadav | Type: Part-time | Net Salary: $40000.00 | Tax: $4000.00
+
+==========================================
+TOTAL NET SALARY: $95800.00
+TOTAL TAX: $11500.00
+AVERAGE SALARY: $47900.00
